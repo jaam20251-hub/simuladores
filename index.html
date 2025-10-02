@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Simulador Educativo Base</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>📘 Simulador Interactivo</h1>
+  <div id="simulador">
+    <div id="grafico">[Gráfico aquí]</div>
+    <div id="controles">
+      <label for="variable">Variable:</label>
+      <input type="range" id="variable" min="0" max="10" step="0.1" value="5">
+      <span id="valorVariable">5.0</span>
+
+      <button onclick="nuevoDesafio()">🎯 Nuevo desafío</button>
+      <button onclick="mostrarResultados()">Mostrar resultados</button>
+    </div>
+  </div>
+
+  <div id="resultados" style="display: none;">
+    <p><strong>Fórmula aplicada:</strong> Resultado = variable * constante</p>
+    <p><strong>Resultado:</strong> <span id="resultado">-</span></p>
+  </div>
+
+  <div id="preguntas">
+    <h3>❓ Preguntas para reflexionar:</h3>
+    <ol>
+      <li>¿Cómo afecta el cambio de variable al resultado?</li>
+      <li>¿Qué tipo de relación observas?</li>
+      <li>¿Podrías predecir el resultado si duplicas el valor?</li>
+    </ol>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
